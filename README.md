@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/VikashThakur62/DSA/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/VikashThakur62/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0485-max-consecutive-ones](https://github.com/VikashThakur62/DSA/tree/master/0485-max-consecutive-ones) |
+| [0528-random-pick-with-weight](https://github.com/VikashThakur62/DSA/tree/master/0528-random-pick-with-weight) |
 | [0560-subarray-sum-equals-k](https://github.com/VikashThakur62/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/VikashThakur62/DSA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/VikashThakur62/DSA/tree/master/0706-design-hashmap) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/VikashThakur62/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/VikashThakur62/DSA/tree/master/0189-rotate-array) |
+| [0528-random-pick-with-weight](https://github.com/VikashThakur62/DSA/tree/master/0528-random-pick-with-weight) |
 | [2409-count-days-spent-together](https://github.com/VikashThakur62/DSA/tree/master/2409-count-days-spent-together) |
 | [3525-find-x-value-of-array-ii](https://github.com/VikashThakur62/DSA/tree/master/3525-find-x-value-of-array-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/VikashThakur62/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -208,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/VikashThakur62/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/VikashThakur62/DSA/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0528-random-pick-with-weight](https://github.com/VikashThakur62/DSA/tree/master/0528-random-pick-with-weight) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/VikashThakur62/DSA/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Data Stream
 |  |
@@ -286,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/VikashThakur62/DSA/tree/master/0238-product-of-array-except-self) |
+| [0528-random-pick-with-weight](https://github.com/VikashThakur62/DSA/tree/master/0528-random-pick-with-weight) |
 | [0560-subarray-sum-equals-k](https://github.com/VikashThakur62/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/VikashThakur62/DSA/tree/master/0724-find-pivot-index) |
 ## Trie
@@ -339,4 +343,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/VikashThakur62/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Randomized
+|  |
+| ------- |
+| [0528-random-pick-with-weight](https://github.com/VikashThakur62/DSA/tree/master/0528-random-pick-with-weight) |
 <!---LeetCode Topics End-->
