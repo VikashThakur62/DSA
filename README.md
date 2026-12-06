@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/VikashThakur62/DSA/tree/master/0485-max-consecutive-ones) |
 | [0528-random-pick-with-weight](https://github.com/VikashThakur62/DSA/tree/master/0528-random-pick-with-weight) |
 | [0560-subarray-sum-equals-k](https://github.com/VikashThakur62/DSA/tree/master/0560-subarray-sum-equals-k) |
+| [0704-binary-search](https://github.com/VikashThakur62/DSA/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/VikashThakur62/DSA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/VikashThakur62/DSA/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/VikashThakur62/DSA/tree/master/0724-find-pivot-index) |
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/VikashThakur62/DSA/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0528-random-pick-with-weight](https://github.com/VikashThakur62/DSA/tree/master/0528-random-pick-with-weight) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/VikashThakur62/DSA/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0704-binary-search](https://github.com/VikashThakur62/DSA/tree/master/0704-binary-search) |
 ## Data Stream
 |  |
 | ------- |
