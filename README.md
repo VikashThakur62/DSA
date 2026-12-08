@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/VikashThakur62/DSA/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/VikashThakur62/DSA/tree/master/0049-group-anagrams) |
+| [0076-minimum-window-substring](https://github.com/VikashThakur62/DSA/tree/master/0076-minimum-window-substring) |
 | [0242-valid-anagram](https://github.com/VikashThakur62/DSA/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/VikashThakur62/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/VikashThakur62/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/VikashThakur62/DSA/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/VikashThakur62/DSA/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/VikashThakur62/DSA/tree/master/0049-group-anagrams) |
+| [0076-minimum-window-substring](https://github.com/VikashThakur62/DSA/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/VikashThakur62/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/VikashThakur62/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/VikashThakur62/DSA/tree/master/0217-contains-duplicate) |
@@ -321,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/VikashThakur62/DSA/tree/master/0076-minimum-window-substring) |
 | [0219-contains-duplicate-ii](https://github.com/VikashThakur62/DSA/tree/master/0219-contains-duplicate-ii) |
 ## Quicksort
 |  |
