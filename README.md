@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/VikashThakur62/DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/VikashThakur62/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/VikashThakur62/DSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/VikashThakur62/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2301-match-substring-after-replacement](https://github.com/VikashThakur62/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/VikashThakur62/DSA/tree/master/2409-count-days-spent-together) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/VikashThakur62/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -320,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0063-unique-paths-ii](https://github.com/VikashThakur62/DSA/tree/master/0063-unique-paths-ii) |
 | [0174-dungeon-game](https://github.com/VikashThakur62/DSA/tree/master/0174-dungeon-game) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/VikashThakur62/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Prefix Sum
 |  |
 | ------- |
