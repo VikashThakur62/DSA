@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/VikashThakur62/DSA/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/VikashThakur62/DSA/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/VikashThakur62/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0141-linked-list-cycle](https://github.com/VikashThakur62/DSA/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/VikashThakur62/DSA/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/VikashThakur62/DSA/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/VikashThakur62/DSA/tree/master/0217-contains-duplicate) |
@@ -298,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/VikashThakur62/DSA/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/VikashThakur62/DSA/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/VikashThakur62/DSA/tree/master/0075-sort-colors) |
+| [0141-linked-list-cycle](https://github.com/VikashThakur62/DSA/tree/master/0141-linked-list-cycle) |
 | [0189-rotate-array](https://github.com/VikashThakur62/DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/VikashThakur62/DSA/tree/master/0283-move-zeroes) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/VikashThakur62/DSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
@@ -375,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/VikashThakur62/DSA/tree/master/0141-linked-list-cycle) |
 | [0705-design-hashset](https://github.com/VikashThakur62/DSA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/VikashThakur62/DSA/tree/master/0706-design-hashmap) |
 ## Hash Function
@@ -403,4 +406,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0853-car-fleet](https://github.com/VikashThakur62/DSA/tree/master/0853-car-fleet) |
 | [2104-sum-of-subarray-ranges](https://github.com/VikashThakur62/DSA/tree/master/2104-sum-of-subarray-ranges) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/VikashThakur62/DSA/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
