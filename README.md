@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/VikashThakur62/DSA/tree/master/0724-find-pivot-index) |
 | [0853-car-fleet](https://github.com/VikashThakur62/DSA/tree/master/0853-car-fleet) |
 | [0912-sort-an-array](https://github.com/VikashThakur62/DSA/tree/master/0912-sort-an-array) |
+| [1046-last-stone-weight](https://github.com/VikashThakur62/DSA/tree/master/1046-last-stone-weight) |
 | [1584-min-cost-to-connect-all-points](https://github.com/VikashThakur62/DSA/tree/master/1584-min-cost-to-connect-all-points) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/VikashThakur62/DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/VikashThakur62/DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -233,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/VikashThakur62/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/VikashThakur62/DSA/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0912-sort-an-array](https://github.com/VikashThakur62/DSA/tree/master/0912-sort-an-array) |
+| [1046-last-stone-weight](https://github.com/VikashThakur62/DSA/tree/master/1046-last-stone-weight) |
 ## Quickselect
 |  |
 | ------- |
